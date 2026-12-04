@@ -1,0 +1,25 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Sarthak Singh
+Roll Number: 2061730467
+Date: Sun Nov 29 18:28:38 UTC 2026
+
+CPU INFORMATION
+Model name:                              AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+Core(s) per socket:                      6
+Socket(s):                               1
+
+MEMORY INFORMATION
+Total Memory: 5.4Gi
+Used Memory: 567Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+    161 snapfuse         0.0
+    206 snapd            0.0
+      1 systemd          0.0
+
+======================================
+Report generated successfully.
+======================================
