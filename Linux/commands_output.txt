@@ -1,0 +1,71 @@
+===== LS -LA HOME =====
+total 124
+drwxr-x--- 11 Mastergoku Mastergoku  4096 Nov 29 14:14 .
+drwxr-xr-x  3 root       root        4096 Oct 21 04:41 ..
+-rw-------  1 Mastergoku Mastergoku 16460 Nov 29 18:03 .bash_history
+-rw-r--r--  1 Mastergoku Mastergoku   220 Oct 21 04:41 .bash_logout
+-rw-r--r--  1 Mastergoku Mastergoku  3771 Oct 21 04:41 .bashrc
+drwxr-x---  4 Mastergoku Mastergoku  4096 Oct 21 04:42 .cache
+drwxr-x---  5 Mastergoku Mastergoku  4096 Nov 29 14:14 .config
+-rw-r--r--  1 Mastergoku Mastergoku   297 Nov 29 14:14 .gitconfig
+drwxr-xr-x  2 Mastergoku Mastergoku  4096 Oct 21 04:42 .landscape
+-rw-------  1 Mastergoku Mastergoku    20 Nov 29 14:11 .lesshst
+drwx------  3 Mastergoku Mastergoku  4096 Oct 31 15:40 .local
+-rw-r--r--  1 Mastergoku Mastergoku     0 Nov 29 13:51 .motd_shown
+-rw-r--r--  1 Mastergoku Mastergoku   807 Oct 21 04:41 .profile
+drwxr-xr-x  8 Mastergoku Mastergoku  4096 Nov 29 13:53 DeveloperPortfolio
+-rw-r--r--  1 Mastergoku Mastergoku   189 Nov  4 04:24 condition.sh
+drwxr-xr-x  2 Mastergoku Mastergoku  4096 Oct 31 16:16 cse103_backups
+drwxr-xr-x  4 Mastergoku Mastergoku  4096 Nov  3 12:46 cse103_lab
+-rwxr-xr-x  1 Mastergoku Mastergoku   426 Oct 31 16:47 defensive_script.sh
+-rw-------  1 Mastergoku Mastergoku     3 Oct 31 15:53 enter:.save
+drwxr-xr-x  9 Mastergoku Mastergoku  4096 Oct 22 10:14 linux_demo
+-rw-r--r--  1 Mastergoku Mastergoku   200 Nov  4 04:34 loops.sh
+-rwxr-xr-x  1 Mastergoku Mastergoku   408 Oct 31 15:44 script1_hello.sh
+-rwxr-xr-x  1 Mastergoku Mastergoku   521 Oct 31 15:59 script2_loops.sh
+-rwxr-xr-x  1 Mastergoku Mastergoku   459 Oct 31 16:01 script3_functions.sh
+drwx------  3 Mastergoku Mastergoku  4096 Nov 29 13:59 snap
+-rw-r--r--  1 Mastergoku Mastergoku  5645 Nov  5 19:45 users.json
+
+===== TOP PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.2  24232 15472 ?        Ss   18:06   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  18:06   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   18:06   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  18:06   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.3  50648 18864 ?        S<s  18:06   0:00 /usr/lib/systemd/systemd-journald
+systemd+      83  0.0  0.2  22432 14556 ?        Ss   18:06   0:00 /usr/lib/systemd/systemd-resolved
+root          87  0.0  0.2  35116 12456 ?        Ss   18:06   0:00 /usr/lib/systemd/systemd-udevd
+root         161  0.2  0.1 454144 11296 ?        Ssl  18:06   0:01 snapfuse /var/lib/snapd/snaps/snapd_28332.snap /snap/snapd/28332 -o ro,nodev,allow_other,suid
+root         162  0.0  0.0 159348  1900 ?        Ssl  18:06   0:00 snapfuse /var/lib/snapd/snaps/core22_3129.snap /snap/core22/3129 -o ro,nodev,allow_other,suid
+
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.8G     0  2.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            2.8G  4.0K  2.8G   1% /mnt/wsl
+drivers         226G  140G   87G  62% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            2.8G   36K  2.8G   1% /mnt/wslg
+none            2.8G     0  2.8G   0% /usr/lib/wsl/lib
+rootfs          2.7G  3.4M  2.7G   1% /init
+none            2.8G  832K  2.8G   1% /run
+none            2.8G     0  2.8G   0% /run/lock
+none            2.8G     0  2.8G   0% /run/shm
+none            2.8G  100K  2.8G   1% /mnt/wslg/versions.txt
+none            2.8G  100K  2.8G   1% /mnt/wslg/doc
+C:\             226G  140G   87G  62% /mnt/c
+D:\             250G   62G  189G  25% /mnt/d
+tmpfs           2.8G     0  2.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse         75M   75M     0 100% /snap/core22/3129
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+snapfuse        4.5M  4.5M     0 100% /snap/tree/54
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           554M   12K  554M   1% /run/user/1000
+
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           5.4Gi       579Mi       4.7Gi       4.4Mi       296Mi       4.8Gi
+Swap:          2.0Gi          0B       2.0Gi
