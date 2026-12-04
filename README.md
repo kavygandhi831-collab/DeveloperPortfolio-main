@@ -3,14 +3,14 @@
 
 A Beginner Developer Ecosystem Portfolio created as a semester capstone project to demonstrate practical skills in Linux, Bash scripting, Git and GitHub, REST APIs, Python, and web development.
 
-**Developer:** Sarthak Singh  
+**Developer:** Kavya  
 **University:** K.R. Mangalam University  
 **Degree:** B.Tech CSE (AI & ML)  
 **Batch:** 2026–2030  
 
 ## Live Portfolio
 
-🌐 [Visit My Portfolio Website](https://sarthak321singh.github.io/DeveloperPortfolio/)
+🌐 [Visit My Portfolio Website](https://github.com/kavygandhi831-collab)
 
 ## About the Project
 
@@ -118,8 +118,8 @@ http://localhost:8000
 
 ## Connect With Me
 
-- **GitHub:** https://github.com/Sarthak321Singh
-- **LinkedIn:** https://www.linkedin.com/in/sarthak-singh-439235430/
+- **GitHub:**https://github.com/kavygandhi831-collab
+- **LinkedIn:** https://www.linkedin.com/in/kavya-812803432?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
